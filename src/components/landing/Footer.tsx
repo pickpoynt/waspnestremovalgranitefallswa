@@ -11,12 +11,12 @@ const Footer = () => {
                 <Bug className="w-7 h-7 text-white" />
               </div>
               <div className="flex flex-col">
-                <span className="text-xl font-black uppercase tracking-tighter leading-none uppercase">Haddon Heights Mold Inspection</span>
+                <span className="text-xl font-black uppercase tracking-tighter leading-none uppercase">Pittsburgh Wasp Removal</span>
                 <span className="text-[10px] font-bold text-indigo-500 uppercase tracking-[0.3em] uppercase">Pros</span>
               </div>
             </a>
             <p className="text-slate-400 text-sm leading-relaxed mb-8 italic font-medium uppercase">
-              Haddon Heights' trusted mold inspection and air quality testing specialists providing comprehensive mold assessment services.
+              Pittsburgh's trusted wasp nest removal and pest control specialists providing safe extermination services.
             </p>
           </div>
 
@@ -24,18 +24,18 @@ const Footer = () => {
             <h4 className="text-[11px] font-black mb-8 uppercase tracking-[0.3em] text-indigo-500">Related Resources</h4>
             <ul className="space-y-4">
               {[
-                "Mold Remediation Eau Claire WI",
-                "Toxic Black Mold Cleanup Gulf Breeze",
-                "Burst Pipe Repair Swarthmore",
-                "Water Damage Restoration Camden"
+                "Ant Exterminator Fairview",
+                "Spider Pest Control Fairview",
+                "Wasp Nest Removal Kaysville",
+                "Hornet Removal Brooksville FL"
               ].map((link) => (
                 <li key={link}>
                   <a
                     href={
-                      link.includes("Mold Remediation") ? "https://moldremediationeauclairewi.vercel.app/" :
-                      link.includes("Toxic Black") ? "https://toxicblackmoldcleanupgulfbreeze.vercel.app/" :
-                      link.includes("Burst Pipe") ? "https://burstpiperepairswarthmore.vercel.app/" :
-                      "https://waterdamagerestorationcamden.vercel.app/"
+                      link.includes("Ant Exterminator") ? "https://antexterminatorfairview.vercel.app/" :
+                      link.includes("Spider Pest") ? "https://spiderspestcontrolfairview.vercel.app/" :
+                      link.includes("Wasp Nest") ? "https://waspnestremovalkaysville.vercel.app/" :
+                      "https://hornetnestremovalbrooksvillefl.vercel.app/"
                     }
                     className="text-slate-400 hover:text-white transition-colors flex items-center gap-3 group"
                   >
@@ -56,7 +56,7 @@ const Footer = () => {
                 </div>
                 <div>
                   <p className="text-[10px] font-bold text-slate-500 uppercase tracking-widest uppercase">Call Now</p>
-                  <a href="tel:8777921410" className="text-sm font-bold text-white uppercase tracking-tight">(877) 792-1410</a>
+                  <a href="tel:3238801224" className="text-sm font-bold text-white uppercase tracking-tight">(323) 880-1224</a>
                 </div>
               </li>
               <li className="flex items-center gap-4 group">
@@ -65,7 +65,7 @@ const Footer = () => {
                 </div>
                 <div>
                   <p className="text-[10px] font-bold text-slate-500 uppercase tracking-widest uppercase">Service Area</p>
-                  <p className="text-sm font-bold text-white uppercase tracking-tight uppercase">Haddon Heights, NJ 08035</p>
+                  <p className="text-sm font-bold text-white uppercase tracking-tight uppercase">Pittsburgh, PA 15222</p>
                 </div>
               </li>
             </ul>
@@ -87,7 +87,7 @@ const Footer = () => {
         <div className="pt-12 border-t border-white/5">
           <div className="flex flex-col md:flex-row justify-between items-center gap-8">
             <p className="text-[10px] font-bold text-slate-500 uppercase tracking-[0.2em] uppercase">
-              © {new Date().getFullYear()} Haddon Heights Mold Inspection Pros. All rights reserved.
+              © {new Date().getFullYear()} Pittsburgh Wasp Nest Removal Pros. All rights reserved.
             </p>
             <div className="flex gap-8">
               <a href="#" className="text-[10px] font-bold text-slate-500 hover:text-white transition-colors uppercase tracking-widest uppercase">Privacy Protocol</a>

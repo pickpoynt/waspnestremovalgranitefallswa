@@ -10,7 +10,7 @@ const Contact = () => {
       <div className="absolute inset-0 z-0">
         <img
           src="/3.jpeg"
-          alt="Haddon Heights mold inspection emergency service area"
+          alt="Pittsburgh wasp nest removal emergency service area"
           className="w-full h-full object-cover opacity-30 brightness-[0.5] grayscale-[0.5]"
         />
         <div className="absolute inset-0 bg-gradient-to-br from-slate-900/95 via-slate-900/80 to-indigo-900/20" />
@@ -23,13 +23,13 @@ const Contact = () => {
             <div className="lg:w-1/2">
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-indigo-600 text-white mb-8 uppercase tracking-[0.2em] text-[10px] font-bold shadow-2xl uppercase text-nowrap">
                 <ShieldAlert className="w-4 h-4" />
-                Mold Inspection Specialists
+                Wasp Removal Specialists
               </div>
               <h2 className="text-4xl md:text-7xl font-black text-white mb-8 uppercase tracking-tighter leading-none italic uppercase">
                 Emergency <br /><span className="text-indigo-400">Response</span>
               </h2>
               <p className="text-slate-400 text-xl leading-relaxed mb-12 italic font-medium border-l-4 border-indigo-600 pl-6 uppercase">
-                Professional mold inspection and air quality testing services for homes and businesses in Haddon Heights and surrounding Camden County areas. Certified inspectors ready to handle mold concerns quickly and protect your indoor air quality.
+                Professional wasp nest removal and pest control services for homes and businesses in Pittsburgh and surrounding Allegheny County areas. Certified exterminators ready to handle wasp infestations quickly and protect your family from dangerous stings.
               </p>
 
               <div className="grid gap-10">
@@ -39,7 +39,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-[10px] font-black text-indigo-400 uppercase tracking-widest mb-2 text-nowrap">Call Now</p>
-                    <a href="tel:8777921410" className="text-3xl font-black text-white hover:text-indigo-400 transition-colors text-nowrap">(877) 792-1410</a>
+                    <a href="tel:3238801224" className="text-3xl font-black text-white hover:text-indigo-400 transition-colors text-nowrap">(323) 880-1224</a>
                   </div>
                 </div>
                 <div className="flex items-center gap-6 group">
@@ -48,7 +48,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <p className="text-[10px] font-black text-slate-500 uppercase tracking-widest mb-2 text-nowrap uppercase">Service Area</p>
-                    <p className="text-2xl font-black text-white text-nowrap uppercase uppercase">Haddon Heights, NJ 08035</p>
+                    <p className="text-2xl font-black text-white text-nowrap uppercase uppercase">Pittsburgh, PA 15222</p>
                   </div>
                 </div>
               </div>
@@ -70,15 +70,15 @@ const Contact = () => {
                     />
                   </div>
                   <Input
-                    placeholder="SERVICE ADDRESS (HADDON HEIGHTS AREA)"
+                    placeholder="SERVICE ADDRESS (PITTSBURGH AREA)"
                     className="h-16 px-6 rounded-2xl bg-slate-50 border-slate-100 text-[11px] font-bold uppercase tracking-widest focus:ring-2 focus:ring-indigo-600 transition-all text-nowrap"
                   />
                   <Textarea
-                    placeholder="DESCRIBE MOLD INSPECTION NEEDS AND AFFECTED AREAS..."
+                    placeholder="DESCRIBE WASP NEST REMOVAL NEEDS AND LOCATIONS..."
                     className="min-h-[160px] p-6 rounded-[2rem] bg-slate-50 border-slate-100 text-[11px] font-bold uppercase tracking-widest focus:ring-2 focus:ring-indigo-600 transition-all text-nowrap"
                   />
                   <Button className="w-full bg-slate-900 text-white hover:bg-indigo-600 h-20 rounded-[2rem] font-black uppercase tracking-[0.2em] text-sm shadow-2xl transition-all active:scale-95 group text-nowrap">
-                    Request Inspection
+                    Request Removal Service
                     <ArrowRight className="w-5 h-5 ml-4 group-hover:translate-x-2 transition-transform text-nowrap" />
                   </Button>
                   <p className="text-center text-[9px] font-black text-slate-400 uppercase tracking-widest mt-6 text-nowrap uppercase">

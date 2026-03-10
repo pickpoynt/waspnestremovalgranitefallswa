@@ -3,21 +3,21 @@ import { Button } from "@/components/ui/button";
 
 const features = [
   {
-    title: "Certified Mold Inspection Specialists",
-    description: "Expert inspectors with specialized training in air quality testing, moisture mapping, and mold remediation protocols for residential and commercial properties.",
+    title: "Certified Wasp Removal Specialists",
+    description: "Expert pest control professionals with specialized training in wasp nest removal, hornet extermination, and stinging insect management for residential and commercial properties.",
     icon: ShieldCheck
   },
   {
     title: "Fast Emergency Response",
-    description: "Quick scheduling and prompt service to address mold concerns before they spread and compromise indoor air quality throughout your property.",
+    description: "Quick scheduling and prompt service to address dangerous wasp infestations before colonies grow and pose increasing risks to your family and pets.",
     icon: Zap
   },
   {
-    title: "Advanced Testing Methods",
-    description: "Professional spore trap air sampling, surface testing, and thermal imaging that accurately identifies mold species and contamination levels without unnecessary destruction.",
+    title: "Safe Extermination Methods",
+    description: "Professional-grade treatments and specialized equipment that effectively eliminate wasps and hornets while prioritizing family and pet safety.",
     icon: Bug
   }
-];;
+];
 
 const WhyUs = () => {
   return (
@@ -26,10 +26,10 @@ const WhyUs = () => {
         <div className="flex flex-col lg:flex-row-reverse gap-16 items-center">
           <div className="lg:w-1/2">
             <h2 className="text-4xl md:text-6xl font-black text-slate-900 mb-8 uppercase tracking-tighter leading-none italic">
-              Why Haddon Heights Trusts <br /><span className="text-indigo-600">Our Mold Inspection Experts</span>
+              Why Pittsburgh Trusts <br /><span className="text-indigo-600">Our Wasp Removal Experts</span>
             </h2>
             <p className="text-slate-600 text-lg leading-relaxed mb-12 italic font-medium border-l-4 border-indigo-600 pl-6">
-              When mold appears in your home or business, you need experienced professionals who understand air quality testing and comprehensive remediation protocols. Our Haddon Heights specialists provide complete mold inspection services tailored to local properties.
+              When wasps invade your home or business, you need experienced professionals who understand safe nest removal and effective extermination protocols. Our Pittsburgh specialists provide complete wasp removal services tailored to local properties.
             </p>
 
             <div className="grid gap-6">
@@ -51,7 +51,7 @@ const WhyUs = () => {
             </div>
 
             <Button className="mt-12 bg-indigo-600 text-white h-16 px-10 rounded-2xl font-black uppercase tracking-widest text-sm shadow-2xl active:scale-95 transition-all" asChild>
-              <a href="tel:8777921410">Call Now</a>
+              <a href="tel:3238801224">Call Now</a>
             </Button>
           </div>
 
@@ -59,7 +59,7 @@ const WhyUs = () => {
             <div className="absolute inset-0 bg-indigo-600/10 rounded-[3rem] -rotate-3 blur-2xl group-hover:rotate-0 transition-transform duration-700" />
             <img
               src="/3.jpeg"
-              alt="Haddon Heights professional mold inspection service"
+              alt="Pittsburgh professional wasp nest removal service"
               className="relative rounded-[3.5rem] shadow-2xl transition-transform group-hover:scale-[1.02] duration-700"
             />
           </div>
